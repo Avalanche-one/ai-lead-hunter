@@ -1,10 +1,10 @@
 [project]
 name = "ai-lead-hunter"
 version = "0.1.0"
-description = "Add your description here"
+description = "MVP for automated discovery, analysis, and qualification of B2B leads"
 readme = "README.md"
 authors = [
-    { name = "avalanche3122", email = "avalanche3122@gmail.com" }
+    { name = "avalanche3122" }
 ]
 requires-python = ">=3.14"
 dependencies = [
