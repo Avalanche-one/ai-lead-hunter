@@ -9,10 +9,11 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "httpx>=0.29.0",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
-ai-lead-hunter = "ai_lead_hunter:main"
+ai-lead-hunter = "ai_lead_hunter.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
