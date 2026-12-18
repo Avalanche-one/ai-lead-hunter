@@ -28,3 +28,6 @@ Thumbs.db
 # Runtime data
 data/*.json
 data/*.db
+
+# Local assistant instructions
+/AGENTS.md
