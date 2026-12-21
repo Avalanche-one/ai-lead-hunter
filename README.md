@@ -62,8 +62,8 @@ describe this selection.
    review.
 3. Attach source links, excerpts, and an evidence-backed automation hypothesis
    when there is enough information.
-4. Save the shortlist as JSON. A score may help order the list; the user decides
-   which businesses to contact.
+4. Save the shortlist as JSON for the user to review and decide which businesses
+   to contact.
 
 See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the grouping rules, output format,
 and acceptance criteria.

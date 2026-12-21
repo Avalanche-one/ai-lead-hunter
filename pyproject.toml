@@ -1,16 +1,14 @@
 [project]
 name = "ai-lead-hunter"
 version = "0.1.0"
-description = "MVP for automated discovery, analysis, and qualification of B2B leads"
+description = "Discover B2B leads and suggest evidence-backed automation hypotheses"
 readme = "README.md"
 authors = [
     { name = "avalanche3122" }
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "beautifulsoup4>=4.15.0",
     "httpx>=0.29.0",
-    "openai>=3.72.0",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
 ]

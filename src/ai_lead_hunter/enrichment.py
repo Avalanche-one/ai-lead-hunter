@@ -119,23 +119,3 @@ def build_vacancy_evidence(vacancies: list[dict[str, str]]) -> list[dict[str, st
                     }
                 )
     return evidence
-
-
-def build_analysis_input(vacancy: dict[str, str], company_name: str | None) -> dict:
-    """Prepare evidence from Tavily results without assuming the listing is active."""
-    source_url = vacancy["url"]
-    title = vacancy["title"].strip()
-    return {
-        "company_name": company_name,
-        "website": None,
-        "website_status": "unconfirmed",
-        "vacancy": {"title": title, "source_url": source_url, "status": "unknown"},
-        "sources": [
-            {"source_url": source_url, "access_method": "tavily_search_excerpt"}
-        ],
-        "evidence": build_vacancy_evidence([vacancy]),
-        "limitations": [
-            "Source material is limited to the search result title and excerpt.",
-            "Vacancy status, task recurrence, and corporate contact are unverified.",
-        ],
-    }
